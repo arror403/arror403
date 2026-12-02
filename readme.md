@@ -6,6 +6,7 @@
 - 1700+ LeetCode problems solved, **42%** of the total **4096** problems. Ranked **0.1%** among **~5 million** users. <!-- From 2022/6/20 to 2026/9/15 (1549 days; 4 years, 2 months, 27 days) only 13 days without submission.  -->
 - Building offline-capable RAG systems
 - Open source contributor for Linux hardware tools
+- [Member](https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/) of openSUSE Forums
 
 ## Featured Projects
 
