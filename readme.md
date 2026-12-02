@@ -41,11 +41,13 @@
 ![Fedora WSL](https://img.shields.io/badge/Fedora_WSL-45-51a2da?logo=fedora&labelColor=1a1a2e)
 ![Windows](https://img.shields.io/badge/Windows-blue)
 
+> Dual boot openSUSE and Windows
 
 ## External Links
 
-[**LeetCode**](https://leetcode.com/u/arror404/)
-
 [**openSUSE forums**](https://forums.opensuse.org/u/arror403/summary)
+> [Trust Level 2 -- Member](https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/): Members keep coming back to your community over a series of weeks; they have not only read, but actively participated long and consistently enough to be trusted with full citizenship.
+
+[**LeetCode**](https://leetcode.com/u/arror404/)
 
 [**Hugging Face**](https://huggingface.co/arror403)
